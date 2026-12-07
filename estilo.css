@@ -38,3 +38,22 @@ h1,h2,.contents h3{font-family:system-ui,sans-serif;font-weight:790;letter-spaci
 .product-actions .button{padding-inline:20px;background:#172741}
 .product-actions .button:hover{background:#16418a}
 @media(max-width:700px){.product-hero{gap:14px}.product-visual{grid-template-columns:48px minmax(0,1fr);padding:8px 0 12px;gap:10px}.product-hero .book{width:min(100%,160px)}.product-hero .hero-copy{padding-top:0}.product-hero h1{font-size:clamp(33px,9vw,55px)}}
+.product-hero{max-width:1020px;margin-inline:auto;gap:clamp(32px,6vw,82px);padding-top:45px}
+.product-visual{grid-template-columns:minmax(0,1fr);justify-items:center;padding:12px 24px 18px;background:#fff}
+.product-hero .book{grid-column:1;grid-row:1;width:min(100%,253px)}
+.product-thumbs{grid-column:1;grid-row:2;display:flex;justify-content:center;margin-top:4px}
+.product-thumbs button{min-width:58px;padding:5px 4px}
+.product-hero .hero-copy{padding-top:0}
+.product-hero .author{margin:10px 0 0}
+.product-price{margin:17px 0 12px}
+.product-hero .subtitle{max-width:42ch;margin:0}
+.product-benefits{padding-bottom:18px}
+.product-benefits li{display:block;position:relative;padding-left:22px}
+.product-benefits li::before{position:absolute;inset-inline-start:0}
+.product-benefits strong{color:var(--ink)}
+.purchase{border-top:1px solid var(--line);padding-top:14px}
+.purchase p{font-size:12px;text-align:center;color:var(--muted);margin-top:7px}
+.product-actions .button{font-size:15px;min-height:51px;border-radius:4px;background:#1a4490}
+.product-facts{max-width:1020px;margin-inline:auto}
+@media(max-width:700px){.product-hero{padding-top:23px;gap:20px}.product-visual{gap:15px;padding-bottom:0}.product-hero .book{width:min(100%,173px)}}
+
