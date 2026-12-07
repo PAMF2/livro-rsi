@@ -77,3 +77,12 @@ h1,h2,.contents h3{font-family:system-ui,sans-serif;font-weight:790;letter-spaci
 .product-actions .button{background:#173c79}
 @media(max-width:700px){.product-visual{min-height:0;padding:22px 12px 14px;gap:16px}.product-hero .book{width:min(100%,170px)}.product-hero .hero-copy{padding-top:0}}
 
+.closing-offer{max-width:1020px;margin:25px auto 32px;background:#132743;color:#fff;display:grid;grid-template-columns:minmax(110px,.65fr) minmax(0,1.35fr);align-items:center;gap:clamp(20px,6vw,85px);padding:clamp(23px,5vw,58px)}
+.closing-cover{display:block;width:min(100%,185px);height:auto;justify-self:center;box-shadow:8px 11px 23px #03091488}
+.closing-offer .edition-copy{max-width:510px}.closing-offer .edition-copy p{color:#dce7f6}
+.closing-offer .closing-format{margin:0 0 10px;font-size:13px;color:#becde1}.closing-offer h2{max-width:15ch}
+.closing-price{display:flex;gap:10px;align-items:baseline;margin:15px 0!important}.closing-price strong{font-size:30px;color:#fff}.closing-price span{font-size:13px}
+.closing-actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap}.closing-actions .button{background:#fff;color:#132743;min-height:45px}.closing-actions .button:hover{background:#e5efff}.closing-actions .text-link{color:#dce7f6}
+.closing-offer .closing-availability{margin:10px 0 0;color:#becde1;font-size:12px}
+@media(max-width:590px){.closing-offer{grid-template-columns:minmax(0,1fr)}.closing-cover{max-width:115px;justify-self:start}}
+
