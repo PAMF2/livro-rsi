@@ -67,3 +67,13 @@ h1,h2,.contents h3{font-family:system-ui,sans-serif;font-weight:790;letter-spaci
 .worked-example{display:grid;grid-template-columns:auto 1fr;gap:9px 15px;margin:17px 0}
 .worked-example dt{font-weight:770;color:#16418a}.worked-example dd{margin:0;color:var(--muted)}
 
+.product-hero{gap:clamp(29px,5vw,64px);padding-top:clamp(22px,4vw,54px)}
+.product-visual{background:#eef2f7;min-height:clamp(320px,42vw,492px);align-content:center;gap:22px}
+.product-hero .book{width:min(100%,270px)}
+.product-hero .book a{display:block;cursor:zoom-in}
+.product-hero .hero-copy{padding-top:11px}
+.product-hero .subtitle{font-size:clamp(18px,2.15vw,24px);letter-spacing:-.02em}
+.product-price span{border-left:1px solid var(--line);padding-left:12px}
+.product-actions .button{background:#173c79}
+@media(max-width:700px){.product-visual{min-height:0;padding:22px 12px 14px;gap:16px}.product-hero .book{width:min(100%,170px)}.product-hero .hero-copy{padding-top:0}}
+

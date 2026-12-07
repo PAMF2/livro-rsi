@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A empresa de uma pessoa — Pedro Afonso Malheiros Freitas</title>
 <meta name="description" content="Um livro sobre construir e operar um negócio solo com IA local, agentes e avaliação. 400 páginas e código por capítulo.">
-<link rel="stylesheet" href="estilo.css?v=8">
+<link rel="stylesheet" href="estilo.css?v=9">
 </head>
 <body>
 <header class="edition"><div class="wrap"><a href="#inicio" class="wordmark" aria-label="RSI, início">RSI<span>.</span></a><nav aria-label="Livro"><a href="#amostra">Ler uma amostra</a><a href="#edicao">Edição digital</a></nav></div></header>
 <main class="wrap" id="inicio">
 <section class="hero product-hero" aria-labelledby="book-title">
 <div class="product-visual">
-<figure class="book"><img id="product-image" src="capa.webp" width="821" height="1232" alt="Capa de A empresa de uma pessoa"></figure>
+<figure class="book"><a id="product-zoom" href="capa.webp" target="_blank" rel="noopener" aria-label="Abrir imagem em tamanho maior"><img id="product-image" src="capa.webp" width="821" height="1232" alt="Capa de A empresa de uma pessoa"></a></figure>
 <div class="product-thumbs" role="group" aria-label="Páginas do livro">
 <button type="button" data-src="capa.webp" data-alt="Capa de A empresa de uma pessoa" aria-pressed="true"><img src="capa.webp" alt="" width="44" height="66">Capa</button>
 <button type="button" data-src="amostra.webp" data-alt="Primeira página do capítulo A empresa que cabe na semana" aria-pressed="false"><img src="amostra.webp" alt="" width="44" height="66">Capítulo 1</button>
@@ -23,7 +23,7 @@
 <h1 id="book-title">A empresa de uma pessoa</h1>
 <p class="author">Por Pedro Afonso Malheiros Freitas</p>
 <div class="product-price"><strong>R$ 30</strong><span>Ebook em PDF · 400 páginas</span></div>
-<p class="subtitle">Como operar uma empresa de uma pessoa com agentes, IA local e testes de qualidade.</p>
+<p class="subtitle">Um manual para tirar da sua rotina os retornos, as triagens e as revisões que você repete toda semana.</p>
 <ul class="product-benefits">
 <li><strong>Da proposta ao pós-venda.</strong> Veja onde automatizar e onde manter uma decisão humana.</li>
 <li><strong>Agentes e IA local.</strong> Rode exemplos e ajuste os modelos, o contexto e as ferramentas.</li>
@@ -31,7 +31,7 @@
 </ul>
 <div class="purchase">
 <div class="product-actions"><a class="button" href="#edicao">Ver a edição de R$ 30 <span aria-hidden="true">→</span></a></div>
-<p><a href="#amostra">Folhear duas páginas antes de comprar</a></p>
+<p><a href="#amostra">Folhear duas páginas</a> <span aria-hidden="true">·</span> <a href="https://github.com/PAMF2/LIVRO/tree/main/capitulos">Ver o código</a></p>
 </div>
 </div>
 </section>
@@ -89,6 +89,7 @@ const image = document.querySelector('#product-image');
 const pages = [...document.querySelectorAll('.product-thumbs button')];
 pages.forEach(button => button.addEventListener('click', () => {
   image.src = button.dataset.src;
+  document.querySelector('#product-zoom').href = button.dataset.src;
   image.alt = button.dataset.alt;
   pages.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
 }));
