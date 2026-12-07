@@ -62,3 +62,8 @@ h1,h2,.contents h3{font-family:system-ui,sans-serif;font-weight:790;letter-spaci
 .contents li::before{content:counter(chapters,decimal-leading-zero);display:block;color:var(--blue);font-size:13px;font-weight:800;margin-bottom:6px}
 .contents h3{font-size:clamp(19px,2vw,24px);letter-spacing:-.025em}
 
+.reading{max-width:1020px;margin:28px auto 0;padding:29px clamp(18px,4vw,42px);border:0;background:#eef2f9}
+.reading h2{max-width:15ch}
+.worked-example{display:grid;grid-template-columns:auto 1fr;gap:9px 15px;margin:17px 0}
+.worked-example dt{font-weight:770;color:#16418a}.worked-example dd{margin:0;color:var(--muted)}
+
