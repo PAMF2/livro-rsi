@@ -57,3 +57,8 @@ h1,h2,.contents h3{font-family:system-ui,sans-serif;font-weight:790;letter-spaci
 .product-facts{max-width:1020px;margin-inline:auto}
 @media(max-width:700px){.product-hero{padding-top:23px;gap:20px}.product-visual{gap:15px;padding-bottom:0}.product-hero .book{width:min(100%,173px)}}
 
+.contents ol{counter-reset:chapters;gap:22px}
+.contents li{counter-increment:chapters;border-top:2px solid #d9dfe6;padding:15px 0 4px}
+.contents li::before{content:counter(chapters,decimal-leading-zero);display:block;color:var(--blue);font-size:13px;font-weight:800;margin-bottom:6px}
+.contents h3{font-size:clamp(19px,2vw,24px);letter-spacing:-.025em}
+
