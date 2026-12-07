@@ -10,14 +10,27 @@
 <body>
 <header class="edition"><div class="wrap"><a href="#inicio" class="wordmark" aria-label="RSI, início">RSI<span>.</span></a><nav aria-label="Livro"><a href="#amostra">Ler uma amostra</a><a href="#edicao">Edição digital</a></nav></div></header>
 <main class="wrap" id="inicio">
-<section class="hero">
+<section class="hero product-hero" aria-labelledby="book-title">
+<div class="product-visual">
+<figure class="book"><img id="product-image" src="capa.webp" width="821" height="1232" alt="Capa de A empresa de uma pessoa"></figure>
+<div class="product-thumbs" role="group" aria-label="Páginas do livro">
+<button type="button" data-src="capa.webp" data-alt="Capa de A empresa de uma pessoa" aria-pressed="true"><img src="capa.webp" alt="" width="44" height="66">Capa</button>
+<button type="button" data-src="amostra.webp" data-alt="Primeira página do capítulo A empresa que cabe na semana" aria-pressed="false"><img src="amostra.webp" alt="" width="44" height="66">Capítulo 1</button>
+<button type="button" data-src="amostra-tabela.webp" data-alt="Página de exemplo com uma tabela de critérios de aceite e um exercício" aria-pressed="false"><img src="amostra-tabela.webp" alt="" width="44" height="66">Exercício</button>
+</div>
+</div>
 <div class="hero-copy">
 <p class="author">Pedro Afonso Malheiros Freitas</p>
-<h1>A empresa de<br class="wide"> uma pessoa</h1>
-<p class="subtitle">Aprenda a escolher o que automatizar, montar o primeiro fluxo de IA e medir se ele devolveu tempo à sua operação.</p>
-<p class="edition-line">Edição digital · 400 páginas · R$ 30</p><a class="button" href="#amostra">Ler uma amostra <span aria-hidden="true">↓</span></a>
+<h1 id="book-title">A empresa de uma pessoa</h1>
+<p class="subtitle">Da proposta ao pós-venda, aprenda a colocar IA para trabalhar nas etapas que ainda dependem de você.</p>
+<div class="product-price"><strong>R$ 30</strong><span>Ebook em português · 400 páginas</span></div>
+<ul class="product-benefits">
+<li>Escolha a primeira tarefa a automatizar e monte um teste antes de integrá-la.</li>
+<li>Use IA local e agentes com acesso aos dados e às ferramentas de que cada tarefa precisa.</li>
+<li>Compare tempo de execução, revisão e retrabalho para decidir se vale colocar o fluxo em uso.</li>
+</ul>
+<div class="product-actions"><a class="button" href="#edicao">Ver a edição de R$ 30 <span aria-hidden="true">→</span></a><a href="#amostra" class="text-link">Ler duas páginas</a></div>
 </div>
-<figure class="book"><img src="capa.webp" width="821" height="1232" alt="Capa do livro A empresa de uma pessoa, com ilustração azul e preta em papel claro"></figure>
 </section>
 <section class="sample" id="amostra" aria-labelledby="sample-title">
 <div><h2 id="sample-title">Veja como o livro funciona por dentro</h2><p>Comece pela proposta esquecida do capítulo 1. Depois, abra a tabela de aceite e veja quais evidências você pediria antes de deixar a IA assumir parte do trabalho.</p></div>
@@ -42,8 +55,8 @@
 </section>
 <section class="edition-box" id="edicao" aria-labelledby="edition-title">
 <div class="edition-copy">
-<h2 id="edition-title">Comece por uma tarefa que volta toda semana.</h2>
-<p>O livro mostra como mapear essa tarefa, separar casos de teste e comparar quanto tempo a equipe leva para chegar a uma entrega revisada. O mesmo método acompanha o estúdio da venda ao pós-venda.</p>
+<h2 id="edition-title">O que você quer tirar da sua lista nesta semana?</h2>
+<p>Traga essa tarefa para o primeiro exercício. Anote como ela chega, o que precisa sair e em quais casos alguém ainda deve revisar. O livro leva esse método da primeira proposta ao pós-venda.</p>
 </div>
 <div class="edition-price">
 <h3>A empresa de uma pessoa</h3>
@@ -61,5 +74,14 @@
 </section>
 </main>
 <footer class="wrap">© 2026 Pedro Afonso Malheiros Freitas</footer>
+<script>
+const image = document.querySelector('#product-image');
+const pages = [...document.querySelectorAll('.product-thumbs button')];
+pages.forEach(button => button.addEventListener('click', () => {
+  image.src = button.dataset.src;
+  image.alt = button.dataset.alt;
+  pages.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+}));
+</script>
 </body>
 </html>
