@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A empresa de uma pessoa | Pedro Afonso Malheiros Freitas</title>
 <meta name="description" content="Aprenda a delegar tarefas da sua operação a agentes de IA e a testar o resultado. Leia cinco páginas grátis.">
-<link rel="stylesheet" href="estilo.css?v=12">
+<link rel="stylesheet" href="estilo.css?v=13">
 </head>
 <body>
-<header class="masthead"><div class="wrap"><span class="wordmark">RSI<span>.</span></span></div></header>
+<header class="masthead"><div class="wrap"><a class="wordmark" href="#inicio" aria-label="RSI, início">RSI<span>.</span></a><nav aria-label="Livro"><a href="#edicao">O livro</a><a href="#conteudo">Conteúdo</a><a href="#amostra">Amostra</a></nav><span class="format-label">Edição digital</span></div></header>
 <main id="inicio">
 <section class="product wrap" id="edicao" aria-labelledby="book-title">
 <div class="product-media">
-<figure class="product-stage"><img id="preview" src="capa.webp" width="821" height="1232" alt="Capa de A empresa de uma pessoa"></figure>
+<figure class="product-stage"><div class="book-object"><img id="preview" src="capa.webp" width="821" height="1232" alt="Capa de A empresa de uma pessoa"></div></figure>
+<p class="gallery-label">Veja por dentro</p>
 <div class="thumbnails" role="group" aria-label="Imagens do livro">
 <button data-src="capa.webp" data-alt="Capa de A empresa de uma pessoa" aria-pressed="true"><img src="capa.webp" width="32" height="48" alt="">Capa</button>
 <button data-src="amostra.webp" data-alt="Abertura do capítulo A empresa que cabe na semana" aria-pressed="false"><img src="amostra.webp" width="32" height="48" alt="">Trecho</button>
@@ -21,19 +22,35 @@
 </div>
 </div>
 <div class="product-copy">
-<p class="byline">A empresa de uma pessoa <span>·</span> Pedro Afonso Malheiros Freitas</p>
-<h1 id="book-title">Delegue a primeira tarefa da sua operação à IA.</h1>
-<p class="pitch">Use uma rotina que você já faz toda semana. Prepare o contexto, teste o agente em casos antigos e descubra o que ainda exige sua revisão.</p>
-<p class="edition"><strong>R$ 30</strong><span>Edição digital · PDF em português · 400 páginas</span></p>
+<h1 id="book-title">A empresa de uma pessoa</h1>
+<p class="product-subtitle">Como construir e operar um negócio solo com IA</p>
+<p class="edition"><strong>R$ 30</strong><span>Ebook · 400 páginas</span></p>
+<p class="pitch">Por <strong>Pedro Afonso Malheiros Freitas</strong>. Acompanhe um estúdio da primeira proposta ao pós-venda e use os exemplos para montar uma operação que você consegue tocar sozinho.</p>
+<p class="benefit-title">Você vai aprender a</p>
+<ul class="offer-benefits">
+<li>Escolher quais tarefas delegar a agentes e onde manter revisão humana.</li>
+<li>Rodar IA local e ligar os modelos às ferramentas do negócio.</li>
+<li>Transformar falhas em testes e comparar versões antes de publicar.</li>
+</ul>
 <a class="cta" href="amostra-capitulo-1.pdf" target="_blank" rel="noopener">Ler 5 páginas grátis <span aria-hidden="true">↗</span></a>
 <p class="cta-note">Abre o PDF do primeiro capítulo. Sem cadastro.</p>
 </div>
+</section>
+<section class="description wrap" aria-labelledby="description-title">
+<h2 id="description-title">Do primeiro pedido à próxima entrega</h2>
+<p>Uma empresa de uma pessoa perde ritmo quando toda aprovação, proposta e resposta precisa passar pelo dono. O livro organiza essas rotinas e mostra como decidir onde a IA pode assumir parte do trabalho. Cada etapa tem exemplos, critérios de revisão e código para reproduzir os casos.</p>
 </section>
 <section class="sample" id="amostra" aria-labelledby="sample-title">
 <div class="wrap sample-layout">
 <div class="spread" aria-hidden="true"><img src="proposta.webp" width="320" height="480" alt="" loading="lazy"><img src="amostra.webp" width="320" height="480" alt="" loading="lazy"></div>
 <div><h2 id="sample-title">Comece pela proposta que ficou sem resposta.</h2><p>No primeiro capítulo, um estúdio troca os lembretes soltos por uma fila de propostas com prazo e próximo passo. Você pode aplicar o mesmo raciocínio a uma tarefa da sua operação.</p><a class="cta" href="amostra-capitulo-1.pdf" target="_blank" rel="noopener">Ler 5 páginas grátis <span aria-hidden="true">↗</span></a></div>
 </div>
+</section>
+<section class="chapter-details wrap" id="conteudo" aria-labelledby="contents-title">
+<h2 id="contents-title">O que você vai montar com o livro</h2>
+<article><img src="proposta.webp" alt="Página sobre como registrar preço e versão de uma proposta" width="170" height="255" loading="lazy"><div><h3>Uma fila comercial que alguém consegue retomar</h3><p>Registre o pedido do comprador, a versão da proposta e a próxima ação. Use o histórico para preparar o retorno sem depender da memória.</p></div></article>
+<article><img src="operacao.webp" alt="Página sobre decisões na operação" width="170" height="255" loading="lazy"><div><h3>Agentes com acesso às ferramentas certas</h3><p>Defina entradas, saídas e limites de acesso. Experimente um modelo local e compare qualidade e tempo antes de adotar o fluxo.</p></div></article>
+<article><img src="avaliacao.webp" alt="Página sobre avaliação de qualidade" width="170" height="255" loading="lazy"><div><h3>Uma rotina para testar a próxima versão</h3><p>Use falhas do trabalho diário para comparar versões e identificar quais mudanças reduziram o retrabalho. O livro explica onde aprendizado por reforço pode ajudar.</p></div></article>
 </section>
 <section class="questions wrap" aria-labelledby="fit-title">
 <h2 id="fit-title">O que você precisa para começar</h2>
@@ -43,6 +60,7 @@
 <li><strong>O ambiente do exemplo escolhido.</strong> Há exercícios de processo e laboratórios com código. Os capítulos indicam quando usar um modelo local ou um provedor.</li>
 </ul>
 </section>
+<section class="closing"><div class="wrap"><h2>Abra o primeiro capítulo</h2><p>Veja como uma proposta esquecida vira uma rotina que dá para acompanhar e testar.</p><a class="cta" href="amostra-capitulo-1.pdf" target="_blank" rel="noopener">Ler 5 páginas grátis <span aria-hidden="true">↗</span></a></div></section>
 </main>
 <footer class="wrap"><p>© 2026 Pedro Afonso Malheiros Freitas. Todos os direitos reservados.</p><p>Amostra gratuita. A edição integral ainda está com o checkout indisponível.</p></footer>
 <script>
@@ -51,6 +69,7 @@ const thumbnails = [...document.querySelectorAll('.thumbnails button')];
 thumbnails.forEach(button => button.addEventListener('click', () => {
   preview.src = button.dataset.src;
   preview.alt = button.dataset.alt;
+  preview.closest('.book-object').classList.toggle('is-page', button.dataset.src !== 'capa.webp');
   thumbnails.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
 }));
 </script>
