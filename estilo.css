@@ -115,6 +115,16 @@ img{max-width:100%}
 .about p{color:var(--muted);max-width:56ch}
 .about .stars{margin-top:16px}
 
+/* repeated CTA rows (Hormozi style) */
+.cta-row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:26px 0 4px}
+.stars-band{text-align:center;padding:30px 0}
+.about-rsi{background:#fff;border-top:1px solid var(--line);padding:56px 0;text-align:center}
+.about-rsi h2{font-size:clamp(24px,3.6vw,38px);font-weight:900;letter-spacing:-.025em}
+.about-rsi p{color:var(--muted);max-width:62ch;margin:10px auto 0}
+.about-rsi .stars{margin:18px 0 8px}
+.about-rsi .founder{margin-top:6px}
+.about-rsi .founder img{display:block;width:min(220px,80vw);margin:22px auto 10px;border-radius:14px;object-fit:cover;aspect-ratio:4/5;object-position:center 20%}
+
 /* ---------- final CTA + newsletter + footer ---------- */
 .final{background:var(--ink);color:#fff;text-align:center;padding:64px 0}
 .final h2{font-size:clamp(28px,4.4vw,48px);font-weight:900;letter-spacing:-.03em;line-height:1.08;max-width:22ch;margin:0 auto 12px;text-transform:uppercase}
