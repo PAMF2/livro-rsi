@@ -84,6 +84,9 @@ img{max-width:100%}
 
 /* ---------- sections 1-5 ---------- */
 .sections{padding:46px 0 8px}
+.sections-head{text-align:center;margin-bottom:8px}
+.sections-head h2{font-size:clamp(30px,4.4vw,48px);font-weight:900;letter-spacing:-.03em;line-height:1.05;max-width:30ch;margin:10px auto 0;text-wrap:balance}
+.sections-head .sub{color:var(--muted);max-width:60ch;margin:12px auto 0;font-size:17px}
 .sec-row{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(26px,6vw,80px);align-items:center;padding:clamp(30px,5vw,56px) 0;border-top:1px solid var(--line)}
 .sec-row:first-child{border-top:0}
 .sec-row:nth-of-type(even) .sec-copy{order:2}
@@ -112,9 +115,9 @@ img{max-width:100%}
 
 /* ---------- FAQ / details ---------- */
 .faq{padding:64px 0 10px}
-.faq h2{font-size:clamp(28px,4vw,44px);font-weight:900;letter-spacing:-.03em}
-.faq .sub{color:var(--muted);margin:8px 0 8px}
-.faq details{border-bottom:1px solid var(--line)}
+.faq h2{font-size:clamp(28px,4vw,44px);font-weight:900;letter-spacing:-.03em;text-align:center}
+.faq .sub{color:var(--muted);margin:10px auto 8px;text-align:center;max-width:52ch}
+.faq details{border-bottom:1px solid var(--line);max-width:820px;margin-inline:auto;text-align:left}
 .faq summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0;font-size:17px;transition:color .15s ease}
 .faq summary:hover{color:var(--gold-dark)}
 .faq summary::-webkit-details-marker{display:none}
