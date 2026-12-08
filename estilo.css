@@ -134,6 +134,23 @@ img{max-width:100%}
 .about-rsi .founder{margin-top:6px}
 .about-rsi .founder img{display:block;width:min(220px,80vw);margin:22px auto 10px;border-radius:14px;object-fit:cover;aspect-ratio:4/5;object-position:center 20%}
 
+/* polished blocks: sample strip, perfect ticks, faq cta, signup */
+.sample-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,72px);align-items:center;text-align:left}
+.sample-pages{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:340px;margin-inline:auto}
+.sample-pages img{width:100%;height:auto;border-radius:6px;box-shadow:0 18px 36px rgba(0,0,0,.4)}
+.sample-pages img:first-child{transform:rotate(-3deg)}
+.sample-pages img:last-child{transform:rotate(3deg)}
+.sample-copy .eyebrow{margin-bottom:10px}
+.sample-copy h2{font-size:clamp(26px,4vw,42px);font-weight:900;letter-spacing:-.03em;line-height:1.08}
+.sample-copy p{color:#c9c4b6;margin:12px 0 22px;max-width:52ch}
+.perfect-card p strong::before{content:"✓ ";color:var(--gold-dark);font-weight:900}
+.signup{max-width:520px;margin:20px auto 0;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.signup input[type=email],.signup input[type=text]{flex:1 1 200px;padding:14px 16px;border-radius:999px;border:1px solid var(--line);font-size:15px;background:#fff;color:var(--ink)}
+.signup input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.signup .btn{flex:0 0 auto}
+.signup-note{font-size:12.5px;color:var(--muted);margin-top:10px}
+.final .price-pill{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:7px 16px;font-weight:800;font-size:14px;margin-bottom:16px}
+
 /* ---------- final CTA + newsletter + footer ---------- */
 .final{background:var(--ink);color:#fff;text-align:center;padding:64px 0}
 .final h2{font-size:clamp(28px,4.4vw,48px);font-weight:900;letter-spacing:-.03em;line-height:1.08;max-width:22ch;margin:0 auto 12px;text-transform:uppercase}
@@ -151,6 +168,7 @@ footer nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bo
 
 /* ---------- responsive ---------- */
 @media(max-width:900px){
+  .sample-grid{grid-template-columns:1fr}
   .learn-grid,.perfect-grid{grid-template-columns:1fr}
   .sec-row{grid-template-columns:1fr}
   .sec-row:nth-of-type(even) .sec-copy{order:0}
