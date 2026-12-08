@@ -65,9 +65,10 @@ img{max-width:100%}
 .band-black cite{font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#b9b4a8}
 
 /* ---------- what you'll learn ---------- */
-.learn{padding:64px 0 18px}
-.learn h2{font-size:clamp(30px,4.4vw,48px);font-weight:900;letter-spacing:-.03em;line-height:1.05}
-.learn .intro{color:var(--muted);max-width:64ch;margin-top:12px;font-size:16.5px}
+.learn{padding:64px 0 18px;text-align:center}
+.learn h2{font-size:clamp(30px,4.4vw,48px);font-weight:900;letter-spacing:-.03em;line-height:1.05;max-width:30ch;margin-inline:auto;text-wrap:balance}
+.learn .intro{color:var(--muted);max-width:64ch;margin:14px auto 0;font-size:17px;line-height:1.6}
+.learn-item{text-align:left}
 .learn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
 .learn-item{border-top:3px solid var(--ink);padding-top:18px}
 .learn-item .icon{width:44px;height:44px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;margin-bottom:12px}
