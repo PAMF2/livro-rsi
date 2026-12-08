@@ -67,7 +67,7 @@ img{max-width:100%}
 /* ---------- what you'll learn ---------- */
 .learn{padding:64px 0 18px;text-align:center}
 .learn h2{font-size:clamp(30px,4.4vw,48px);font-weight:900;letter-spacing:-.03em;line-height:1.05;max-width:30ch;margin-inline:auto;text-wrap:balance}
-.learn .intro{color:var(--muted);max-width:64ch;margin:14px auto 0;font-size:17px;line-height:1.6}
+.learn .intro{color:var(--muted);max-width:64ch;margin:14px auto 0;font-size:17px;line-height:1.6;text-align:center}
 .learn-item{text-align:left}
 .learn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
 .learn-item{border-top:3px solid var(--ink);padding-top:18px}
