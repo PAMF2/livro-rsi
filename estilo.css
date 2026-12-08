@@ -71,6 +71,11 @@ img{max-width:100%}
 .learn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
 .learn-item{border-top:3px solid var(--ink);padding-top:18px}
 .learn-item .icon{width:44px;height:44px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;margin-bottom:12px}
+.learn-item .num{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;font-weight:900;font-size:15px;letter-spacing:.04em;margin-bottom:14px}
+.learn-item h3{font-size:clamp(19px,2.4vw,23px)}
+.faq details[open]{border-left:3px solid var(--gold);padding-left:16px}
+.faq summary{font-size:17px}
+.final .cta-row{margin-top:22px}
 .learn-item h3{font-size:20px;font-weight:900;letter-spacing:-.01em;text-transform:uppercase}
 .learn-item h3 em{color:var(--gold);font-style:normal}
 .learn-item p{color:var(--muted);margin-top:8px}
