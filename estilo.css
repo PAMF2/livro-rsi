@@ -64,3 +64,26 @@ footer{border-top:1px solid var(--rule);padding:15px 0 25px;color:var(--muted);f
 .closing{background:#162641;color:#fff;text-align:center;padding:clamp(30px,5vw,60px) 0}.closing p{margin:11px 0 17px;color:#e1e9f7}.closing .cta{margin-inline:auto;background:#fff;color:#173761}
 @media(max-width:700px){.format-label{display:none}.masthead .wrap{min-height:52px}.masthead nav{font-size:12px}.product{grid-template-columns:minmax(0,1fr);padding-top:26px;gap:20px}.product-stage{min-height:0;padding:17px}.book-object{width:min(45%,145px)}.description{grid-template-columns:minmax(0,1fr);gap:10px}.chapter-details article,.chapter-details article:nth-of-type(2){grid-template-columns:88px minmax(0,1fr)}.chapter-details article:nth-of-type(2) img{grid-area:auto}}
 
+.masthead{border-bottom:1px solid #e9ebf0}
+.product{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);padding-top:clamp(42px,7vw,86px);padding-bottom:42px;gap:clamp(30px,6vw,82px)}
+.product-stage{background:#fff;min-height:385px;padding-top:70px}
+.book-object{width:min(52%,202px)}
+.product h1{font-size:clamp(37px,4.1vw,57px);max-width:19ch;letter-spacing:-.045em;text-transform:uppercase;line-height:1.02}
+.product h1 span{font-size:.48em;letter-spacing:-.025em;display:block;color:#46536a;margin-top:9px}
+.product-subtitle{text-transform:uppercase;font-size:clamp(15px,1.6vw,21px);letter-spacing:.01em;margin-top:14px}
+.product-copy .pitch{margin:24px 0 18px}
+.offer-benefits{font-size:16px;font-weight:630}
+.product-copy .cta{max-width:none}
+.gallery-label,.thumbnails{background:#f1f4fa}
+.gallery-label{border-radius:8px 8px 0 0;padding-top:12px}
+.thumbnails{border-radius:0 0 8px 8px;padding-bottom:13px}
+.product-details{margin-bottom:40px;border-top:1px solid var(--rule)}
+.product-details details{border-bottom:1px solid var(--rule)}
+.product-details summary{cursor:pointer;font-weight:760;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;list-style:none}
+.product-details summary::-webkit-details-marker{display:none}
+.product-details summary::after{content:'+';color:var(--blue);font-size:20px}
+.product-details details[open] summary::after{content:'−'}
+.product-details details div{max-width:75ch;padding-bottom:16px;color:var(--muted)}
+.product-details p+p{margin-top:8px}
+@media(max-width:700px){.product{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:24px;padding-bottom:25px}.product-stage{min-height:0;padding:20px 10px}.book-object{width:min(45%,145px)}.product h1{font-size:clamp(31px,8.5vw,46px)}.product-copy .pitch{margin:14px 0}.product-details{margin-bottom:24px}}
+
